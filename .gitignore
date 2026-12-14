@@ -1,0 +1,7 @@
+__pycache__/
+.env
+test_seti/sonuclar/*
+!test_seti/sonuclar/.gitkeep
+data/harita_okumalar.jsonl
+.pytest_cache/
+.venv/
