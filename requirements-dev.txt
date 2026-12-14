@@ -1,0 +1,3 @@
+-r requirements.txt
+httpx>=0.27           # BSD-3-Clause (testlerde FastAPI TestClient için)
+pillow>=10            # MIT-CMU (yalnız sentetik örnek üretmek için)

@@ -1,0 +1,51 @@
+{
+  "_aciklama": "Griggs-Putnam ağaç deformasyon ölçeği ve yıllık ortalama rüzgâr hızı aralıkları. Hız aralıkları kaynaktaki mph değerlerinden 0.44704 ile m/s'ye çevrildi. Kod 'varsayilan_tablo' alanındaki tabloyu kullanır.",
+  "varsayilan_tablo": "pnl2521_rev1_1980",
+  "siniflar": {
+    "0": {"ad": "Deformasyon yok", "aciklama": "Gövde dik, tepe simetrik; rüzgâr izi görülmüyor."},
+    "1": {"ad": "Fırçalanma ve hafif bayraklanma", "aciklama": "Dal uçları ve ince sürgünler rüzgâr altına doğru taranmış; tepe hafifçe asimetrik."},
+    "2": {"ad": "Hafif bayraklanma", "aciklama": "Rüzgâr üstü tarafta dallar kısa ve seyrek; tepe belirgin biçimde rüzgâr altına uzamış."},
+    "3": {"ad": "Orta bayraklanma", "aciklama": "Dalların büyük kısmı rüzgâr altı tarafta; tepe bayrak gibi tek yana dönük."},
+    "4": {"ad": "Tam bayraklanma", "aciklama": "Rüzgâr üstü tarafta neredeyse hiç dal yok; tepe tamamen tek yanda."},
+    "5": {"ad": "Kısmi devrilme (throwing)", "aciklama": "Gövdenin üst kısmı da rüzgâr altına eğilmiş."},
+    "6": {"ad": "Tam devrilme (throwing)", "aciklama": "Gövdenin tamamı rüzgâr altına belirgin biçimde eğik."},
+    "7": {"ad": "Halı gibi yayılma (carpeting)", "aciklama": "Ağaç yere yakın, yatay ve halı gibi büyüyor."}
+  },
+  "tablolar": {
+    "pnl2521_rev1_1980": {
+      "kaynak_id": "wegley1980",
+      "birim_kaynakta": "mph",
+      "not": "Tablo 8, s. 33. Çevrimiçi metin çıkarımında başlık satırı 5, hız satırı 6 değer gösteriyor; ilk aralık I. sınıfa atandı (ölçeğin yaygın kullanımıyla uyumlu). 0 ve VII için kaynakta sayısal aralık yok. Sınıf açıklamaları kaynaktaki Şekil 33'ün görsel sıralamasına ve metindeki fırçalanma, bayraklanma, devrilme, halılaşma tanımlarına dayanan özet yorumdur.",
+      "araliklar_mph": {
+        "0": null,
+        "1": [7, 9],
+        "2": [9, 11],
+        "3": [11, 13],
+        "4": [13, 16],
+        "5": [15, 18],
+        "6": [16, 21],
+        "7": [21, null]
+      }
+    },
+    "pnl2521_1978_on_sonuc": {
+      "kaynak_id": "wegley1978",
+      "birim_kaynakta": "mph",
+      "not": "İlk baskı Tablo 5.3, s. 5.31. Hewson, Wade ve Baker'ın (Oregon State Üniversitesi) Douglas göknarı ve sarıçam üzerindeki ön sonuçları. Yalnız I-V.",
+      "araliklar_mph": {
+        "0": null,
+        "1": [6, 10],
+        "2": [8, 12],
+        "3": [11, 15],
+        "4": [12, 19],
+        "5": [13, 22],
+        "6": null,
+        "7": null
+      }
+    }
+  },
+  "gecerlilik_notlari": [
+    "Ölçek en çok iğne yapraklı, tek başına duran, budanmamış ağaçlarda kalibre edilmiştir.",
+    "Sonuç tek bir sayı değil, yıllık ortalama için olası bir aralıktır; komşu sınıfların aralıkları örtüşür.",
+    "Budama, bina gölgesi, yamaç ve tuzlu deniz serpintisi şekli rüzgârdan bağımsız olarak bozabilir."
+  ]
+}

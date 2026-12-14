@@ -1,0 +1,16 @@
+{
+  "_aciklama": "İKİNCİ ADIM, DENEYSEL. Büyüme formu ve kaplama oranından basit hava temizliği sınıfı. Eşikler kalibre edilmedi; atölyede test setiyle ayarlanacak. Kaynaklar: nhm_liken (formların duyarlılığı), hawksworth_rose1970 (kademeli ölçek fikri).",
+  "kaynak_idler": ["nhm_liken", "hawksworth_rose1970"],
+  "siniflar": {
+    "A": {"ad": "Temiz hava belirtisi", "aciklama": "Çalımsı (dallı, sakal gibi) likenler var; çeşitlilik ve kaplama yüksek."},
+    "B": {"ad": "Orta", "aciklama": "Yapraklı likenler yaygın, çalımsı yok ya da az."},
+    "C": {"ad": "Kirlilik belirtisi", "aciklama": "Yalnız kabuksu likenler ya da çok düşük kaplama."},
+    "D": {"ad": "Belirsiz / liken yok", "aciklama": "Liken görülmedi. Kirlilik, ağacın genç olması, kabuk tipi ya da kuru iklim olabilir; tek başına yorumlanmaz."}
+  },
+  "kurallar": [
+    "calimsi formu varsa ve kaplama >= 5-25 ise A",
+    "yaprakli formu varsa B",
+    "yalnız kabuksu form varsa ya da kaplama 1-5 ise C",
+    "liken yoksa D"
+  ]
+}

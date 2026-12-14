@@ -1,0 +1,6 @@
+# Çalışma bağımlılıkları (lisanslar LISANSLAR.md içinde)
+fastapi>=0.115        # MIT
+uvicorn>=0.30         # BSD-3-Clause
+python-multipart>=0.0.9  # Apache-2.0 (fotoğraf yükleme formu için)
+pydantic>=2.7         # MIT
+anthropic>=2.20       # Claude sağlayıcısı için; mock ile çalışırken gerekmez

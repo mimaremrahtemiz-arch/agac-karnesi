@@ -1,0 +1,1 @@
+"""Ağaç Karnesi uygulama paketi."""

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ağaç Karnesi · Ortak rüzgâr haritası</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="ust">
+  <div class="ust-ic">
+    <div class="marka">
+      <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8"/><path d="M16 27V15M16 15c-5 0-8-3-8-7 4 0 8 2 8 7zm0 0c5 0 8-3 8-7-4 0-8 2-8 7z"/></svg>
+      <div><h1>Ortak rüzgâr haritası</h1>
+        <p class="alt">Her daire yaklaşık 10 km'lik bir hücre; çizgi rüzgârın estiği yönü gösterir.</p></div>
+    </div>
+    <nav class="ust-nav" aria-label="Sayfalar"><a href="/">Yeni ağaç oku</a></nav>
+  </div>
+</header>
+<main class="harita-sayfa">
+  <p id="durum" class="bekleme" role="status">Harita yükleniyor…</p>
+  <div id="harita" role="region" aria-label="Ortak rüzgâr haritası"></div>
+  <p class="lejant" id="lejant"></p>
+</main>
+<footer class="alt-bilgi"><p>Haritada fotoğraf ve tam konum yok. Okumalar tahmindir; ölçüm istasyonunun yerini tutmaz.</p></footer>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="/static/harita.js"></script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+{
+  "wegley1980": {
+    "atif": "Wegley, H. L., Ramsdell, J. V., Orgill, M. M., Drake, R. L. (1980). A Siting Handbook for Small Wind Energy Conversion Systems. PNL-2521 Rev. 1. Battelle Pacific Northwest Laboratory, ABD Enerji Bakanlığı için. Tablo 8, s. 33.",
+    "url": "https://www.osti.gov/servlets/purl/5490541",
+    "kullanim": "Griggs-Putnam sınıfı ile yıllık ortalama rüzgâr hızı aralığı (varsayılan tablo)."
+  },
+  "wegley1978": {
+    "atif": "Wegley, H. L., Orgill, M. M., Drake, R. L. (1978). A Siting Handbook for Small Wind Energy Conversion Systems. PNL-2521. Battelle Pacific Northwest Laboratories. Tablo 5.3, s. 5.31.",
+    "url": "https://library.uniteddiversity.coop/Energy/Wind/Siting_Hand_Book_for_Small_Windmills.pdf",
+    "kullanim": "İlk baskıdaki ön sonuç tablosu (karşılaştırma için)."
+  },
+  "gwa3": {
+    "atif": "Global Wind Atlas 3.0. DTU Wind Energy ve Dünya Bankası Grubu. Lisans: Creative Commons Attribution 4.0 (CC BY 4.0).",
+    "url": "https://datacatalog.worldbank.org/search/dataset/0038957/global-wind-atlas",
+    "kullanim": "Test setindeki noktalar için model tabanlı yıllık ortalama rüzgâr hızı (karşılaştırma)."
+  },
+  "nhm_liken": {
+    "atif": "Askham, B. Nature and pollution: what lichens tell us about toxic air. Natural History Museum, Londra.",
+    "url": "https://www.nhm.ac.uk/discover/nature-and-pollution-what-lichens-tell-us-about-toxic-air.html",
+    "kullanim": "Çalımsı likenlerin kirliliğe duyarlılığı, kabuksu likenlerin dayanıklılığı; çeşitlilik ve boyut azaldıkça kirlilik artar."
+  },
+  "hawksworth_rose1970": {
+    "atif": "Hawksworth, D. L., Rose, F. (1970). Qualitative scale for estimating sulphur dioxide air pollution in England and Wales using epiphytic lichens. Nature 227, 145-148.",
+    "url": "https://www.nature.com/articles/227145a0",
+    "kullanim": "Ağaç kabuğu likenleriyle kükürt dioksit kirliliğini kademeli ölçekle tahmin etme yaklaşımı."
+  },
+  "omafra_kucuk_turbin": {
+    "atif": "Ontario Tarım, Gıda ve Kırsal İşler Bakanlığı (OMAFRA). Electricity generation using small wind turbines for home or farm use. Ontario Hükümeti.",
+    "url": "https://www.ontario.ca/page/electricity-generation-using-small-wind-turbines-home-or-farm-use",
+    "kullanim": "Küçük rüzgâr türbini için yıllık ortalama en az 4,0-4,5 m/s; ölçüm en az 1 yıl ve göbek yüksekliğinde."
+  },
+  "open_meteo": {
+    "atif": "Open-Meteo Historical Weather API (ERA5 yeniden analizi, 0,25°). Veri CC BY 4.0.",
+    "url": "https://open-meteo.com/en/docs/historical-weather-api",
+    "kullanim": "Geçmiş yılların saatlik 10 m rüzgârıyla bağımsız karşılaştırma."
+  },
+  "fao2013_sera": {
+    "atif": "FAO (2013). Good Agricultural Practices for greenhouse vegetable crops: Principles for Mediterranean climate areas. FAO Plant Production and Protection Paper 217, Roma. Bölüm 2: Greenhouse site selection.",
+    "url": "https://www.fao.org/agriculture/crops/publications/detail/en/item/276049",
+    "kullanim": "Sera yeri: kısa üç ayda günlük ~8,5 MJ/m² ışınım ve 500-550 saat ışık; ısıtmasız serada ortalama sıcaklık alt sınırı 12 °C; don zararı."
+  },
+  "sentinel2": {
+    "atif": "Copernicus Sentinel-2 MSI Level-2A, Earth Search STAC (Element 84) üzerinden. Contains modified Copernicus Sentinel data.",
+    "url": "https://registry.opendata.aws/sentinel-2-l2a-cogs/",
+    "kullanim": "Noktadaki aylık NDVI ve NDWI."
+  },
+  "tucker1979": {
+    "atif": "Tucker, C. J. (1979). Red and photographic infrared linear combinations for monitoring vegetation. Remote Sensing of Environment 8(2), 127-150.",
+    "url": "https://ntrs.nasa.gov/citations/19790049033",
+    "kullanim": "NDVI formülü."
+  },
+  "mcfeeters1996": {
+    "atif": "McFeeters, S. K. (1996). The use of the Normalized Difference Water Index (NDWI) in the delineation of open water features. International Journal of Remote Sensing 17, 1425. doi:10.1080/01431169608948714",
+    "url": "https://ui.adsabs.harvard.edu/abs/1996IJRS...17.1425M/abstract",
+    "kullanim": "NDWI formülü; 0,3 su eşiği için McFeeters (2013)."
+  }
+}
